@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.imgur.com/m0AfMLb.png" alt="Wazuh logo"/>
+</p>
+
 # wazuh-azure-prereqs
 
 Part 1 of 3 in the Wazuh SIEM Lab on Azure. This repository builds the Azure foundation for the lab: a resource group, virtual network, locked-down firewall rules, and an Ubuntu 24.04 VM that will host the Wazuh server.
